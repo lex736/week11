@@ -1,0 +1,41 @@
+===== heroes.txt =====
+Batman
+Wonder Woman
+Iron Man
+Thor
+
+
+===== villains.txt =====
+Joker
+Loki
+Hela
+
+
+===== weapons.txt =====
+Wooden Sword
+Iron Dagger
+Magic Wand
+
+
+===== battle_history.txt =====
+Batman defeated Joker
+Thor defeated Loki for 17 damage
+Superman defeated Hela
+Iron Man defeated Loki
+
+
+===== guild.txt =====
+The Ember Guild
+
+
+===== save.txt =====
+Thor|Magic Wand|83
+
+
+===== week11_my_code.py =====
+def save_battle(hero, villain):
+    with open("battle_history.txt", "a", encoding="utf-8") as file:
+        file.write(hero + " defeated " + villain + "\n")
+
+save_battle("Superman", "Hela")
+save_battle("Iron Man", "Loki")
